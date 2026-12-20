@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+/* ─── Design tokens ──────────────────────────────────────────────────
+   Colours are checked against the background for WCAG AA:
+   fg ≈ 18:1, muted ≈ 11.6:1, subtle ≈ 7.7:1 on #0a0a0a
+   (well above AA; the extra headroom keeps body text crisp).            */
+@theme inline {
+  --color-bg: #0a0a0a;
+  --color-surface: #111111;
+  --color-fg: #f4f4f5;
+  --color-muted: #c6c6cc;
+  --color-subtle: #a1a1a8;
+  --color-line: rgb(255 255 255 / 0.08);
+  --color-line-strong: rgb(255 255 255 / 0.14);
+
+  /* Font families come from src/lib/fonts.ts */
+  --font-sans: var(--font-family-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-family-serif), ui-serif, Georgia, serif;
+  --font-mono: var(--font-family-mono), ui-monospace, monospace;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background: var(--color-bg);
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgb(255 255 255 / 0.9);
+  color: #0a0a0a;
+}
+
+:focus-visible {
+  outline: 2px solid rgb(255 255 255 / 0.85);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ─── Custom utilities ─────────────────────────────────────────────── */
+
+/* Soft white glow for big headlines */
+@utility text-glow {
+  text-shadow:
+    0 0 1px rgb(255 255 255 / 0.35),
+    0 0 18px rgb(255 255 255 / 0.28),
+    0 0 48px rgb(255 255 255 / 0.12);
+}
+
+/* Brushed-metal gradient for the italic serif accent word.
+   text-shadow fights background-clip, so the glow is a drop-shadow. */
+@utility text-metal {
+  background-image: linear-gradient(
+    172deg,
+    #ffffff 0%,
+    #e7e7ea 38%,
+    #9b9ba2 70%,
+    #d9d9de 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 16px rgb(255 255 255 / 0.22));
+}
+
+/* Near-black page background with a soft vignette + top glow */
+@utility bg-vignette {
+  background:
+    radial-gradient(
+      ellipse 70% 45% at 50% 0%,
+      rgb(255 255 255 / 0.07),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 120% 90% at 50% 40%,
+      #151515 0%,
+      #0c0c0c 55%,
+      #050505 100%
+    );
+}
+
+/* Fine film grain to stop gradients banding */
+@utility bg-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+}
