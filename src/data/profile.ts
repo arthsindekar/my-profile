@@ -5,13 +5,13 @@ import type { Profile } from "@/types";
  * The headline is example copy: rewrite it in your own voice.
  */
 export const profile: Profile = {
-  name: "[Your Name]",
-  role: "[Software Engineer]",
-  siteTitle: "[Your Name] — [Software Engineer]",
+  name: "Arth Sindekar",
+  role: "Software Engineer",
+  siteTitle: "Arth Sindekar — Software Engineer",
   description:
-    "[One-sentence summary of who you are and what you build, used for search results and link previews.]",
+    "Software Engineer based in Boston,MA.",
   siteUrl: "https://your-domain.vercel.app",
-  email: "you@example.com",
+  email: "arth28sindekar@gmail.com",
 
   headline: {
     lead: "I build software that feels fast, clean &",
@@ -20,32 +20,33 @@ export const profile: Profile = {
 
   // Shown as "● Open to … · …" above the headline. Delete to hide it.
   availability: {
-    role: "[Software Engineering roles]",
-    start: "[Summer 2027]",
+    role: "Full-Stack & Backend SWE roles",
+    start: "Available from Jan 2027",
   },
 
   bio: [
-    "[Your role] at [Company]. Based in [City].",
-    "[One line about your focus, past roles or what you're looking for.]",
+    "Production backends, full-stack apps & ML that ships.",
+    "MS in Computer Science at Northeastern University, graduating Dec 2026",
+    "Previously 2 years at Capgemini building Spring Boot and Node.js microservices",
   ],
 
   about: [
-    "[A short paragraph about who you are, what you work on and what you care about as an engineer.]",
-    "[A second paragraph about how you like to work, what you're learning, or what you do outside of code.]",
+    "I'm a software engineer finishing my MS in Computer Science at Northeastern, with two years of experience building backend systems at Capgemini. I work mostly in Java, Spring Boot and Node.js, and lately I've been building full-stack and machine learning projects, including a course platform and a live app that predicts congressional votes. What I care about most is building things that keep working when real people depend on them: services that stay up, data that stays correct, and code the next engineer can actually understand. I like owning a problem end to end, and I'm happiest when I can see someone using what I built.",
+    "I like to learn new things. Outside of work I enjoy playing table tennis and chess.",
   ],
 
-  contactLine: "[Open to new opportunities — say hello.]",
+  contactLine: "You can reach me at",
 
   socials: [
     {
       label: "GitHub",
-      href: "https://github.com/your-username",
+      href: "https://github.com/arthsindekar",
       icon: "github",
       ariaLabel: "GitHub profile",
     },
     {
       label: "LinkedIn",
-      href: "https://www.linkedin.com/in/your-username",
+      href: "https://www.linkedin.com/in/arth-sindekar",
       icon: "linkedin",
       ariaLabel: "LinkedIn profile",
     },

@@ -35,8 +35,8 @@ export interface Profile {
     role: string;
     start: string;
   };
-  /** Two short lines shown under the headline. */
-  bio: [primary: string, secondary: string];
+  /** Short lines shown as bullets under the headline (2–4 reads best). */
+  bio: string[];
   /** Longer paragraphs for the Info page. */
   about: string[];
   /** One line shown in the footer above your email. */

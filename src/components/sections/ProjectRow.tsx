@@ -43,12 +43,12 @@ export function ProjectRow({ project, index }: Props) {
           {number}
           {project.year && <span className="ml-3">{project.year}</span>}
         </p>
-        <h2 className="text-glow mt-3 text-2xl font-medium tracking-[-0.03em] text-fg sm:text-3xl">
+        <h2 className="text-glow mt-3 text-3xl font-medium tracking-[-0.035em] text-fg sm:text-4xl">
           <Link href={`/projects/${project.slug}`} className="rounded-sm transition-opacity hover:opacity-80">
             {project.name}
           </Link>
         </h2>
-        <p className="mt-3 text-base leading-relaxed text-muted">{project.impact}</p>
+        <p className="mt-4 text-base leading-relaxed text-fg/95 sm:text-lg">{project.impact}</p>
         <TagList tags={project.tags} className="mt-5" />
         <ProjectLinks project={project} withCaseStudy className="mt-7" />
       </div>

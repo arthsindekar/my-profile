@@ -11,8 +11,8 @@ export function TechPill({ children, size = "md", className }: Props) {
   return (
     <span
       className={cn(
-        "inline-flex items-center rounded-full border border-line bg-white/[0.03] font-mono text-muted",
-        size === "sm" ? "px-2.5 py-0.5 text-[11px]" : "px-3 py-1 text-xs",
+        "inline-flex items-center rounded-full bg-white/90 font-mono font-medium text-neutral-950 shadow-[0_0_14px_rgb(255_255_255/0.12)]",
+        size === "sm" ? "px-2.5 py-0.5 text-xs" : "px-3 py-1 text-[13px]",
         className,
       )}
     >

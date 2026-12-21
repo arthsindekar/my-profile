@@ -13,7 +13,7 @@ export function GlowHeading({ lead, emphasis, className }: Props) {
     <h1
       className={cn(
         "text-glow text-balance font-sans font-medium tracking-[-0.045em] text-fg",
-        "text-[clamp(2.125rem,4.6vw,3.625rem)] leading-[0.98]",
+        "text-[clamp(2rem,4.2vw,3.125rem)] leading-[0.98]",
         className,
       )}
     >

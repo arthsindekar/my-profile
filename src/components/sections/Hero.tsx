@@ -9,16 +9,14 @@ import { profile } from "@/data/profile";
 import { skills } from "@/data/skills";
 
 export function Hero() {
-  const [primary, secondary] = profile.bio;
-
   return (
     <section id="top" aria-label="Introduction" className="pt-0 sm:pt-1">
       <Container>
-        <Reveal onMount y={20} className="mx-auto max-w-3xl">
+        <Reveal onMount y={20} className="mx-auto max-w-2xl">
           <BrowserWindow contentClassName="flex flex-col">
-            <div className="px-6 pt-9 pb-3 sm:px-10 sm:pt-11 lg:px-12 lg:pt-12">
+            <div className="px-6 pt-6 pb-2 sm:px-9 sm:pt-7 lg:px-10 lg:pt-7">
               {profile.availability && (
-                <Reveal onMount delay={0.1} className="mb-6 sm:mb-7">
+                <Reveal onMount delay={0.1} className="mb-5 flex justify-center sm:mb-6">
                   <AvailabilityBadge {...profile.availability} />
                 </Reveal>
               )}
@@ -31,19 +29,31 @@ export function Hero() {
                 />
               </Reveal>
 
-              <Reveal onMount delay={0.3} className="mt-8 sm:mt-10 md:ml-auto md:w-fit md:max-w-md md:pr-[4%]">
-                <p className="text-base leading-snug text-fg sm:text-[17px]">{primary}</p>
-                <p className="mt-1 text-base leading-snug text-muted sm:text-[17px]">{secondary}</p>
+              <Reveal onMount delay={0.3} className="mt-5 sm:mt-6">
+                <ul aria-label="About me" className="max-w-xl space-y-2 sm:space-y-2.5">
+                  {profile.bio.map((line, i) => (
+                    <li
+                      key={i}
+                      className="flex gap-3 text-[17px] leading-snug text-fg sm:text-lg"
+                    >
+                      <span
+                        aria-hidden
+                        className="mt-[0.5em] size-1.5 shrink-0 rounded-full bg-fg shadow-[0_0_8px_rgb(255_255_255/0.6)]"
+                      />
+                      <span className={i === 0 ? "font-medium" : undefined}>{line}</span>
+                    </li>
+                  ))}
+                </ul>
               </Reveal>
 
-              <div className="mt-6 flex justify-center sm:mt-8">
-                <ScrollHint href="#work" label="Scroll to featured projects" />
+              <div className="mt-3 flex justify-center sm:mt-4">
+                <ScrollHint href="#experience" label="Scroll to experience" />
               </div>
             </div>
 
             <Reveal onMount delay={0.45} y={0}>
-              <div className="border-t border-white/[0.06] bg-black/20 px-6 py-3.5 sm:px-10">
-                <ul aria-label="Tech stack" className="flex flex-wrap items-center justify-center gap-2">
+              <div className="border-t border-white/[0.06] bg-black/20 px-3 py-3 sm:px-4">
+                <ul aria-label="Tech stack" className="flex flex-wrap items-center justify-center gap-1.5">
                   {skills.map((s) => (
                     <li key={s.name}>
                       <TechPill>{s.name}</TechPill>

@@ -18,7 +18,8 @@ const SECTION_IDS: Record<NavKey, string> = {
   experience: "experience",
   education: "education",
 };
-const ORDER: NavKey[] = ["home", "projects", "experience", "education"];
+/** Must follow the order the sections appear on the home page. */
+const ORDER: NavKey[] = ["home", "experience", "education", "projects"];
 
 /** Pixels scrolled before the nav condenses into the floating pill. */
 const CONDENSE_AT = 80;
@@ -26,9 +27,9 @@ const CONDENSE_AT = 80;
 function navItems(isHome: boolean): NavItem[] {
   return [
     { key: "home", label: "Home", href: "/" },
-    { key: "projects", label: "Projects", href: isHome ? "/#work" : "/projects" },
     { key: "experience", label: "Experience", href: "/#experience" },
     { key: "education", label: "Education", href: "/#education" },
+    { key: "projects", label: "Projects", href: isHome ? "/#work" : "/projects" },
   ];
 }
 
@@ -61,7 +62,12 @@ function sectionInView(): NavKey {
   let current: NavKey = "home";
   for (const key of ORDER) {
     const el = document.getElementById(SECTION_IDS[key]);
-    if (el && el.getBoundingClientRect().top <= line) current = key;
+    if (!el) continue;
+    // Measure from where the content starts, not the section's top
+    // padding, so a short section (Education) isn't skipped over by the
+    // next one's padding crossing the line first.
+    const top = el.getBoundingClientRect().top + parseFloat(getComputedStyle(el).paddingTop);
+    if (top <= line) current = key;
   }
   // At the very bottom the last section may never reach the line.
   const atBottom =

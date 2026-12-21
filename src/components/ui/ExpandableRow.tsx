@@ -26,10 +26,10 @@ export function ExpandableRow({ title, subtitle, meta, bullets, size = "md" }: P
   const line = (
     <>
       <span className="flex min-w-0 flex-1 flex-col gap-0.5 sm:flex-row sm:items-baseline sm:gap-4">
-        <span className={cn("font-medium text-fg", sm ? "text-[15px]" : "text-base sm:text-lg")}>
+        <span className={cn("text-glow font-medium tracking-tight text-fg", sm ? "text-base sm:text-lg" : "text-lg sm:text-xl")}>
           {title}
         </span>
-        <span className={cn("text-muted", sm ? "text-sm" : "text-[15px]")}>{subtitle}</span>
+        <span className={cn("text-fg/90", sm ? "text-[15px] sm:text-base" : "text-base sm:text-[17px]")}>{subtitle}</span>
       </span>
       <span className="shrink-0 font-mono text-xs text-subtle tabular-nums">{meta}</span>
       <span
@@ -78,10 +78,10 @@ export function ExpandableRow({ title, subtitle, meta, bullets, size = "md" }: P
               transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
               className="overflow-hidden"
             >
-              <ul className={cn("space-y-2 pb-6 pr-10", sm ? "text-sm" : "text-[15px]")}>
+              <ul className={cn("space-y-2.5 pb-6 pr-10", sm ? "text-[15px] sm:text-base" : "text-base sm:text-[17px]")}>
                 {bullets!.map((b, i) => (
-                  <li key={i} className="flex gap-3 leading-relaxed text-muted">
-                    <span aria-hidden className="mt-[0.6em] size-1 shrink-0 rounded-full bg-subtle" />
+                  <li key={i} className="flex gap-3 leading-relaxed text-fg/95">
+                    <span aria-hidden className="mt-[0.65em] size-1.5 shrink-0 rounded-full bg-fg/70" />
                     {b}
                   </li>
                 ))}

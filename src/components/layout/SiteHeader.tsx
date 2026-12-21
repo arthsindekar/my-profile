@@ -43,7 +43,7 @@ export function SiteHeader() {
         )}
       >
         <Link href="/" className="col-start-1 row-start-1 w-fit justify-self-start rounded-md leading-tight">
-          <span className="block text-[15px] font-semibold tracking-tight text-fg sm:text-base">
+          <span className="text-glow block text-lg font-semibold tracking-tight text-fg sm:text-xl">
             {profile.name}
           </span>
           <span

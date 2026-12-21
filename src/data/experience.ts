@@ -3,37 +3,16 @@ import type { Role } from "@/types";
 /** Most recent first. Each role expands to show its bullets. */
 export const experience: Role[] = [
   {
-    company: "[Company One]",
-    title: "[Job Title]",
-    start: "[Mon YYYY]",
-    end: "Present",
-    location: "[City]",
+    company: "Capgemini",
+    title: "Software Engineer",
+    start: "December 2022",
+    end: "December 2024",
+    location: "Mumbai",
     bullets: [
-      "[Impact bullet: what you built or changed, and the measurable result.]",
-      "[Impact bullet: a problem you solved and who it helped.]",
-      "[Impact bullet: a technical decision you drove and its outcome.]",
+      "Designed, built, and operated scalable Java (Spring Boot) and NodeJS/ExpressJS backend microservices for enterprise workflows,sustaining 99.99% service availability in production.",
+      "Optimized PostgreSQL queries and fixed PostgreSQL BDR data synchronization failures and concurrent access conflicts, lifting systemuptime by 20%.",
+      "Built Angular frontends on Spring Boot REST APIs, including a real-time Smart Parking Management System with collision-free booking, cutting user interaction latency by 35%",
     ],
   },
-  {
-    company: "[Company Two]",
-    title: "[Job Title]",
-    start: "[Mon YYYY]",
-    end: "[Mon YYYY]",
-    location: "[City]",
-    bullets: [
-      "[Impact bullet: what you built or changed, and the measurable result.]",
-      "[Impact bullet: a problem you solved and who it helped.]",
-    ],
-  },
-  {
-    company: "[Company Three]",
-    title: "[Job Title]",
-    start: "[Mon YYYY]",
-    end: "[Mon YYYY]",
-    location: "[City]",
-    bullets: [
-      "[Impact bullet: what you built or changed, and the measurable result.]",
-      "[Impact bullet: a problem you solved and who it helped.]",
-    ],
-  },
+
 ];

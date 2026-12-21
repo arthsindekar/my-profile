@@ -3,19 +3,23 @@ import type { Education } from "@/types";
 /** `bullets` is optional; rows without bullets are not expandable. */
 export const education: Education[] = [
   {
-    school: "[University Name]",
-    degree: "[Degree, Major]",
-    start: "[YYYY]",
-    end: "[YYYY]",
+    school: "Northeastern University",
+    degree: "Computer Science, M.S.",
+    start: "Jan 2025",
+    end: "Dec 2026",
     bullets: [
-      "[Relevant coursework, honours, or activities.]",
-      "[A project, role or achievement worth calling out.]",
+      "Relevant Coursework: Machine Learning, Program Design Paradigm, Database Systems, Web Development, Cloud Computing, Artificial Intelligence",
+      "Senator of the Graduate Student Government (GSG)",
     ],
   },
   {
-    school: "[University Name]",
-    degree: "[Degree, Major]",
-    start: "[YYYY]",
-    end: "[YYYY]",
+    school: "University of Pune",
+    degree: "Electronics and Telecommunication, B.E.",
+    start: "Jun 2018",
+    end: "Aug 2022",
+    bullets: [
+      "Relevant Coursework: OOP, DSA",
+      
+    ],
   },
 ];
