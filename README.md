@@ -4,7 +4,6 @@ Personal portfolio of **Arth Sindekar**, software engineer. Built with Next.js, 
 
 **Live site:** [your-domain.vercel.app](https://your-domain.vercel.app)
 
-![Portfolio preview](public/images/preview.png)
 
 ---
 
