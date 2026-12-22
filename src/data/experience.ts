@@ -4,7 +4,7 @@ import type { Role } from "@/types";
 export const experience: Role[] = [
   {
     company: "Capgemini",
-    title: "Software Engineer",
+    title: "Software Engineer Full Time",
     start: "December 2022",
     end: "December 2024",
     location: "Mumbai",
