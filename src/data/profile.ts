@@ -5,12 +5,12 @@ import type { Profile } from "@/types";
  * The headline is example copy: rewrite it in your own voice.
  */
 export const profile: Profile = {
-  name: "Arth Sindekar",
+  name: "Arth Sindekar, Boston, MA",
   role: "Software Engineer",
   siteTitle: "Arth Sindekar — Software Engineer",
   description:
     "Software Engineer based in Boston,MA.",
-  siteUrl: "https://your-domain.vercel.app",
+  siteUrl: "https://arth-sindekar-liard-kappa.vercel.app/",
   email: "arth28sindekar@gmail.com",
 
   headline: {
@@ -26,7 +26,7 @@ export const profile: Profile = {
 
   bio: [
     "Production backends, full-stack apps & ML that ships.",
-    "MS in Computer Science at Northeastern University, graduating Dec 2026",
+    "MS in Computer Science at Northeastern University, Boston MA graduating Dec 2026",
     "Previously 2 years at Capgemini building Spring Boot and Node.js microservices",
   ],
 
