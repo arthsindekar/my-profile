@@ -28,6 +28,7 @@ export const profile: Profile = {
     "Production backends, full-stack apps & ML that ships.",
     "MS in Computer Science at Northeastern University, Boston MA graduating Dec 2026",
     "Previously 2 years at Capgemini building Spring Boot and Node.js microservices",
+    "Open to relocation and remote work",
   ],
 
   about: [
