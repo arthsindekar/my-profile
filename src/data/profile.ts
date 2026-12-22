@@ -5,17 +5,25 @@ import type { Profile } from "@/types";
  * The headline is example copy: rewrite it in your own voice.
  */
 export const profile: Profile = {
-  name: "Arth Sindekar, Boston, MA",
-  role: "Software Engineer",
+  name: "Arth Sindekar",
+  role: "Software Engineer, Boston, MA",
   siteTitle: "Arth Sindekar — Software Engineer",
   description:
     "Software Engineer based in Boston,MA.",
   siteUrl: "https://arth-sindekar-liard-kappa.vercel.app/",
   email: "arth28sindekar@gmail.com",
+  // Shown under your email in the footer. Delete to hide it.
+  location: "Boston, MA",
 
   headline: {
     lead: "I build software that feels fast, clean &",
     emphasis: "human.",
+  },
+
+  // Photo to the left of the hero window (wide screens). Delete to hide it.
+  portrait: {
+    src: "/images/ArthHeadshot.png",
+    alt: "Portrait of Arth Sindekar",
   },
 
   // Shown as "● Open to … · …" above the headline. Delete to hide it.
@@ -25,8 +33,7 @@ export const profile: Profile = {
   },
 
   bio: [
-    "Production backends, full-stack apps & ML that ships.",
-    "MS in Computer Science at Northeastern University, Boston MA graduating Dec 2026",
+    "MS in Computer Science at Northeastern University, Boston MA, graduating Dec 2026",
     "Previously 2 years at Capgemini building Spring Boot and Node.js microservices",
     "Open to relocation and remote work",
   ],

@@ -17,8 +17,8 @@ export const projects: Project[] = [
     image: {
       src: "/images/projects/kambaz.png",
       alt: "Kambaz course management platform",
-      width: 1600,
-      height: 1000,
+      width: 2940,
+      height: 1414,
     },
     tags: ["React", "Next.js", "Node.js", "Express", "MongoDB"],
     featured: true,
@@ -50,8 +50,8 @@ export const projects: Project[] = [
     image: {
       src: "/images/projects/us-congress-predictor.png",
       alt: "U.S. Congressional voting prediction",
-      width: 1600,
-      height: 1000,
+      width: 1302,
+      height: 1234,
     },
     tags: ["Python", "Scikit-learn", "Neural Networks", "Boosted Trees"],
     featured: true,
@@ -83,8 +83,8 @@ export const projects: Project[] = [
     image: {
       src: "/images/projects/mediabias.png",
       alt: "TruthLens news bias detector",
-      width: 1600,
-      height: 1000,
+      width: 1056,
+      height: 1312,
     },
     tags: ["Python", "PyTorch", "Transformers", "Scikit-learn", "Pandas"],
     featured: true,

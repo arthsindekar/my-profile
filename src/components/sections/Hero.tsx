@@ -2,17 +2,40 @@ import { Container } from "@/components/layout/Container";
 import { AvailabilityBadge } from "@/components/ui/AvailabilityBadge";
 import { BrowserWindow } from "@/components/ui/BrowserWindow";
 import { GlowHeading } from "@/components/ui/GlowHeading";
+import { HeroPortrait } from "@/components/ui/HeroPortrait";
 import { Reveal } from "@/components/ui/Reveal";
 import { ScrollHint } from "@/components/ui/ScrollHint";
 import { TechPill } from "@/components/ui/TechPill";
 import { profile } from "@/data/profile";
+import { cn } from "@/lib/cn";
 import { skills } from "@/data/skills";
 
 export function Hero() {
   return (
     <section id="top" aria-label="Introduction" className="pt-0 sm:pt-1">
       <Container>
-        <Reveal onMount y={20} className="mx-auto max-w-2xl">
+        <Reveal
+          onMount
+          y={20}
+          className={cn(
+            "relative mx-auto max-w-2xl",
+            // With the photo on the left, nudge the window right a little so
+            // the pair looks balanced (fully centring the pair would need
+            // 156px / 194px, which sits too far right under the nav).
+            profile.portrait && "xl:left-[90px] 2xl:left-[110px]",
+          )}
+        >
+          {profile.portrait && (
+            // Sits in the left gutter beside the window; only where there's room.
+            <Reveal
+              onMount
+              delay={0.35}
+              className="absolute top-16 right-full mr-8 hidden w-[280px] xl:block 2xl:mr-12 2xl:w-[340px]"
+            >
+              <HeroPortrait {...profile.portrait} />
+            </Reveal>
+          )}
+
           <BrowserWindow contentClassName="flex flex-col">
             <div className="px-6 pt-6 pb-2 sm:px-9 sm:pt-7 lg:px-10 lg:pt-7">
               {profile.availability && (

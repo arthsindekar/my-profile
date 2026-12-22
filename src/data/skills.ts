@@ -5,10 +5,10 @@ import type { Skill } from "@/types";
  * Keep it to roughly 5–8 items so it stays on one line on desktop.
  */
 export const skills: Skill[] = [
-  { name: "[TypeScript]" },
-  { name: "[React]" },
-  { name: "[Next.js]" },
-  { name: "[Node.js]" },
-  { name: "[PostgreSQL]" },
-  { name: "[AWS]" },
+  { name: "TypeScript" },
+  { name: "React" },
+  { name: "Next.js" },
+  { name: "Node.js" },
+  { name: "PostgreSQL" },
+  { name: "AWS" },
 ];

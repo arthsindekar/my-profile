@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
 
-export type NavKey = "home" | "projects" | "experience" | "education";
+export type NavKey = "home" | "projects" | "experience" | "education" | "contact";
 
 export interface NavItem {
   key: NavKey;
@@ -17,9 +17,11 @@ const SECTION_IDS: Record<NavKey, string> = {
   projects: "work",
   experience: "experience",
   education: "education",
+  // the footer, which is on every page
+  contact: "contact",
 };
 /** Must follow the order the sections appear on the home page. */
-const ORDER: NavKey[] = ["home", "experience", "education", "projects"];
+const ORDER: NavKey[] = ["home", "experience", "education", "projects", "contact"];
 
 /** Pixels scrolled before the nav condenses into the floating pill. */
 const CONDENSE_AT = 80;
@@ -30,6 +32,8 @@ function navItems(isHome: boolean): NavItem[] {
     { key: "experience", label: "Experience", href: "/#experience" },
     { key: "education", label: "Education", href: "/#education" },
     { key: "projects", label: "Projects", href: isHome ? "/#work" : "/projects" },
+    // The footer is on every page, so this always scrolls in place.
+    { key: "contact", label: "Contact", href: "#contact" },
   ];
 }
 
@@ -143,7 +147,9 @@ export function useNavigation() {
   const onItemClick = useCallback(
     (e: MouseEvent<HTMLAnchorElement>, key: NavKey, before?: () => void) => {
       const modified = e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0;
-      if (!isHome || modified) {
+      // Off the home page, items navigate, except Contact: the footer is
+      // on every page, so it scrolls in place there too.
+      if ((!isHome && key !== "contact") || modified) {
         if (!modified) before?.();
         return; // let <Link> navigate
       }

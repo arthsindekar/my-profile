@@ -62,7 +62,7 @@ export function CaseStudySkeleton() {
         </div>
       </Container>
       <Container className="mt-14 sm:mt-20">
-        <div className="mx-auto aspect-[16/10] max-w-5xl animate-pulse rounded-[28px] border border-white/[0.07] bg-white/[0.02] motion-reduce:animate-none" />
+        <div className="mx-auto aspect-[16/10] max-w-2xl animate-pulse rounded-[28px] border border-white/[0.07] bg-white/[0.02] motion-reduce:animate-none" />
       </Container>
     </div>
   );
@@ -92,16 +92,16 @@ export function CaseStudy({ project, next }: Props) {
       </Container>
 
       <Container className="mt-14 sm:mt-20">
-        <Reveal onMount delay={0.15} className="mx-auto max-w-5xl">
+        <Reveal onMount delay={0.15} className="mx-auto max-w-2xl">
           <BrowserWindow>
-            <div className="relative aspect-[16/10]">
+            <div className="relative aspect-[16/10] bg-[radial-gradient(ellipse_at_50%_0%,#1c1c1f,#0b0b0c_70%)]">
               <Image
                 src={project.image.src}
                 alt={project.image.alt}
                 fill
                 priority
-                sizes="(min-width: 1024px) 1024px, 100vw"
-                className="object-cover"
+                sizes="(min-width: 768px) 672px, 100vw"
+                className="object-contain p-4 sm:p-6"
               />
             </div>
           </BrowserWindow>

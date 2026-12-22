@@ -43,12 +43,12 @@ export function SiteHeader() {
         )}
       >
         <Link href="/" className="col-start-1 row-start-1 w-fit justify-self-start rounded-md leading-tight">
-          <span className="text-glow block text-lg font-semibold tracking-tight text-fg sm:text-xl">
+          <span className="text-glow block text-[22px] font-semibold tracking-tight text-fg sm:text-[26px]">
             {profile.name}
           </span>
           <span
             className={cn(
-              "block max-h-5 overflow-hidden text-xs text-muted sm:text-[13px]",
+              "mt-0.5 block max-h-7 overflow-hidden text-[15px] font-medium text-fg/90 sm:text-[17px]",
               "transition-[max-height,opacity] duration-500 ease-out-soft motion-reduce:transition-none",
               "group-data-[condensed=true]:max-h-0 group-data-[condensed=true]:opacity-0",
             )}

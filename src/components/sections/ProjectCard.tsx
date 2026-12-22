@@ -15,14 +15,15 @@ export function ProjectCard({ project, priority }: Props) {
   return (
     <article className="group relative">
       <BrowserWindow size="sm" className="transition-[border-color,box-shadow] duration-300 group-hover:border-white/15">
-        <div className="relative aspect-[16/10] overflow-hidden">
+        {/* contain, not cover: screenshots vary in shape, so show each one whole */}
+        <div className="relative aspect-[16/9] overflow-hidden bg-[radial-gradient(ellipse_at_50%_0%,#1c1c1f,#0b0b0c_70%)]">
           <Image
             src={project.image.src}
             alt={project.image.alt}
             fill
             priority={priority}
             sizes="(min-width: 1024px) 352px, (min-width: 640px) 576px, 100vw"
-            className="object-cover object-top transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.025]"
+            className="object-contain p-2.5 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.025]"
           />
         </div>
       </BrowserWindow>

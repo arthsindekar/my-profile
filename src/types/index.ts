@@ -22,6 +22,8 @@ export interface Profile {
   /** Your deployed URL, e.g. https://yourname.vercel.app (used for SEO). */
   siteUrl: string;
   email: string;
+  /** Shown as "Location: …" under the email in the footer. */
+  location?: string;
   /** The hero headline. `emphasis` is rendered in the italic serif. */
   headline: {
     lead: string;
@@ -34,6 +36,15 @@ export interface Profile {
   availability?: {
     role: string;
     start: string;
+  };
+  /**
+   * Cut-out portrait shown to the left of the hero window
+   * (wide screens only). Remove it to hide the photo.
+   */
+  portrait?: {
+    /** Path under /public, e.g. /images/ArthHeadshot.png. */
+    src: string;
+    alt: string;
   };
   /** Short lines shown as bullets under the headline (2–4 reads best). */
   bio: string[];
