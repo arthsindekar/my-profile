@@ -2,7 +2,7 @@
 
 Personal portfolio of **Arth Sindekar**, software engineer. Built with Next.js, TypeScript, Tailwind CSS and Framer Motion.
 
-**Live site:** [your-domain.vercel.app](https://your-domain.vercel.app)
+**Live site:** https://arth-sindekar-liard-kappa.vercel.app/
 
 
 ---
